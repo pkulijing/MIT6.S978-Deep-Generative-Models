@@ -36,3 +36,7 @@ MIT 深度生成模型课程学习笔记，基于 AI 生成初版，通过与 AI
 
 - [Assignment 1: VAE](pset1.ipynb)
 - [Assignment 2: PixelCNN](pset2.ipynb)
+
+## 许可证
+
+pkulijing 的原创笔记和代码采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。第三方内容沿用各自的许可。课程与教材原文、图表、数据集和作业框架不在授权范围内。
